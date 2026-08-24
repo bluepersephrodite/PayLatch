@@ -1,0 +1,40 @@
+{
+  "description": "Real devnet transaction in which the fee payer transferred lamports to itself and paid a fee. Net credit after fee adjustment is zero, so it must never satisfy a payment. Kept as a regression test for the fee-payer adjustment in native credit extraction.",
+  "capturedAt": "2026-08-24T21:37:50.333Z",
+  "endpoint": "https://api.devnet.solana.com",
+  "signature": "aEJk15hGYJJf1WvPYKztWZjQZtJ16ZJqwWpCAydybbUj5szdwWagHYaACEjsRXoR29ff6Ca3z3SdFK5brCPhwao",
+  "lookup": {
+    "status": {
+      "slot": "487541500",
+      "confirmations": null,
+      "err": null,
+      "confirmationStatus": "finalized"
+    },
+    "transaction": {
+      "signature": "aEJk15hGYJJf1WvPYKztWZjQZtJ16ZJqwWpCAydybbUj5szdwWagHYaACEjsRXoR29ff6Ca3z3SdFK5brCPhwao",
+      "slot": "487541500",
+      "blockTime": "1787607365",
+      "accountKeys": [
+        "2Pmk7us6qt6NVzDFomUkxDMAM5eT9kBbVvgFC3jMX93t",
+        "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr",
+        "11111111111111111111111111111111"
+      ],
+      "meta": {
+        "err": null,
+        "fee": "5000",
+        "preBalances": [
+          "4999075000",
+          "41499609334",
+          "1"
+        ],
+        "postBalances": [
+          "4999070000",
+          "41499609334",
+          "1"
+        ],
+        "preTokenBalances": [],
+        "postTokenBalances": []
+      }
+    }
+  }
+}

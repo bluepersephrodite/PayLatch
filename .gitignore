@@ -1,0 +1,39 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.tsbuildinfo
+
+# ---------------------------------------------------------------------------
+# Secrets and local state. Nothing below may ever be committed.
+# ---------------------------------------------------------------------------
+
+# Devnet keypairs written by `npm run devnet:keygen`, and the local proof
+# database. `.devnet/payer.json` is a raw ed25519 private key.
+.devnet/
+
+# Any Solana keypair file, wherever it lands
+*keypair*.json
+id.json
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Local SQLite settlement stores
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# editors and OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# scratch
+.scratch/
+coverage/

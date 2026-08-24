@@ -1,0 +1,40 @@
+{
+  "description": "Real devnet native SOL transfer (System program) crediting 2997290000 lamports to an account that is not the fee payer.",
+  "capturedAt": "2026-08-24T21:38:55.871Z",
+  "endpoint": "https://api.devnet.solana.com",
+  "signature": "4pFgYm2P9EAbxQvkePuVjopKh9oX8b8x8CpS9bvvU6hNua6uXerwMxpTvx7waGx4JzA2sK2EStxeCSbJ9MRdTgw1",
+  "lookup": {
+    "status": {
+      "slot": "487542182",
+      "confirmations": null,
+      "err": null,
+      "confirmationStatus": "finalized"
+    },
+    "transaction": {
+      "signature": "4pFgYm2P9EAbxQvkePuVjopKh9oX8b8x8CpS9bvvU6hNua6uXerwMxpTvx7waGx4JzA2sK2EStxeCSbJ9MRdTgw1",
+      "slot": "487542182",
+      "blockTime": "1787607512",
+      "accountKeys": [
+        "6zpXZVGhVYU6F6BhvsFRVRC3f5KmGGohQdaPyHKBXK7q",
+        "8iVJQkseuaVQESn9ATBP6km7UhYsaTNJnYsqkPmaLdmc",
+        "11111111111111111111111111111111"
+      ],
+      "meta": {
+        "err": null,
+        "fee": "5000",
+        "preBalances": [
+          "2997295000",
+          "0",
+          "1"
+        ],
+        "postBalances": [
+          "0",
+          "2997290000",
+          "1"
+        ],
+        "preTokenBalances": [],
+        "postTokenBalances": []
+      }
+    }
+  }
+}

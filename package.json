@@ -1,0 +1,34 @@
+{
+  "name": "paylatch-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "PayLatch - Solana settlement and reconciliation layer",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "scripts": {
+    "build": "npm run build -w @paylatch/core && npm run build -w @paylatch/cli",
+    "typecheck": "npm run typecheck -w @paylatch/core && npm run typecheck -w @paylatch/cli && npm run typecheck -w @paylatch/devnet-proof && tsc -p examples/tsconfig.json && tsc -p scripts/tsconfig.json",
+    "test": "vitest run --project unit",
+    "test:watch": "vitest",
+    "test:devnet": "PAYLATCH_DEVNET=1 vitest run --project devnet",
+    "clean": "rm -rf packages/*/dist apps/*/dist packages/*/tsconfig.tsbuildinfo apps/*/tsconfig.tsbuildinfo",
+    "devnet:keygen": "tsx apps/devnet-proof/src/main.ts keygen",
+    "devnet:status": "tsx apps/devnet-proof/src/main.ts status",
+    "devnet:proof": "tsx apps/devnet-proof/src/main.ts run",
+    "capture:fixtures": "tsx scripts/capture-fixtures.ts",
+    "verify:all": "npm run typecheck && npm run build && npm run test",
+    "pretest": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.23.12",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  }
+}

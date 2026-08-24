@@ -1,0 +1,97 @@
+{
+  "description": "Real devnet SPL token transfer (Circle devnet USDC) that succeeded and reached finalized commitment. The recipient's associated token account was credited 10 USDC.",
+  "capturedAt": "2026-08-24T21:37:50.282Z",
+  "endpoint": "https://api.devnet.solana.com",
+  "signature": "5pZaQQbUsc3bHoLGhd1RoPs5VnW1DyD8KDEHoXTcgjeUNMUTBTfTGKpZYxaAkggH6Lmp8W1kgXGwH5jkTCFqxXto",
+  "lookup": {
+    "status": {
+      "slot": "487537279",
+      "confirmations": null,
+      "err": null,
+      "confirmationStatus": "finalized"
+    },
+    "transaction": {
+      "signature": "5pZaQQbUsc3bHoLGhd1RoPs5VnW1DyD8KDEHoXTcgjeUNMUTBTfTGKpZYxaAkggH6Lmp8W1kgXGwH5jkTCFqxXto",
+      "slot": "487537279",
+      "blockTime": "1787606456",
+      "accountKeys": [
+        "7dYPyxCgdj2jG9THkY8feFyHpJJQhkxkRm8CwrBpakK5",
+        "6vJzoQmpEwsFnr7wAoBnzsQpLT7WkCCopD87ae68zyqs",
+        "DJsH8UGohj1iyTkHbRSAZ8xLJebGMuHbnvbadbe6GV8s",
+        "11111111111111111111111111111111",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+        "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+        "ATokenGPvbdGVxr1b2hvZbsiqW5xWH25efTNsLJA8knL",
+        "AoWiSGLZrj9RxVxhqByBcVcRjYNzs1jga4tAQ4didYUZ"
+      ],
+      "meta": {
+        "err": null,
+        "fee": "5000",
+        "preBalances": [
+          "14933374400",
+          "2039280",
+          "2039280",
+          "1",
+          "15367267856",
+          "413397035289",
+          "5938070540",
+          "0"
+        ],
+        "postBalances": [
+          "14933369400",
+          "2039280",
+          "2039280",
+          "1",
+          "15367267856",
+          "413397035289",
+          "5938070540",
+          "0"
+        ],
+        "preTokenBalances": [
+          {
+            "accountIndex": 1,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "AoWiSGLZrj9RxVxhqByBcVcRjYNzs1jga4tAQ4didYUZ",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "10000000",
+              "decimals": 6
+            }
+          },
+          {
+            "accountIndex": 2,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "7dYPyxCgdj2jG9THkY8feFyHpJJQhkxkRm8CwrBpakK5",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "1146706490",
+              "decimals": 6
+            }
+          }
+        ],
+        "postTokenBalances": [
+          {
+            "accountIndex": 1,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "AoWiSGLZrj9RxVxhqByBcVcRjYNzs1jga4tAQ4didYUZ",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "20000000",
+              "decimals": 6
+            }
+          },
+          {
+            "accountIndex": 2,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "7dYPyxCgdj2jG9THkY8feFyHpJJQhkxkRm8CwrBpakK5",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "1136706490",
+              "decimals": 6
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "description": "Real devnet transaction that FAILED on chain (InstructionError). It still contains a fully formed spl-token transfer instruction in its inner instructions, which is exactly why parsing instructions is not sufficient to prove a payment.",
+  "capturedAt": "2026-08-24T21:37:50.308Z",
+  "endpoint": "https://api.devnet.solana.com",
+  "signature": "CJZvBjG5hCSAE7swtgwgJgWH6JoMn9duTTa3DA563r7A6KZjx3QVYqvTXJMjJUcBJcXtgyttj47GJ5tXCRkTeFj",
+  "lookup": {
+    "status": {
+      "slot": "487536827",
+      "confirmations": null,
+      "err": {
+        "InstructionError": [
+          0,
+          {
+            "Custom": 1
+          }
+        ]
+      },
+      "confirmationStatus": "finalized"
+    },
+    "transaction": {
+      "signature": "CJZvBjG5hCSAE7swtgwgJgWH6JoMn9duTTa3DA563r7A6KZjx3QVYqvTXJMjJUcBJcXtgyttj47GJ5tXCRkTeFj",
+      "slot": "487536827",
+      "blockTime": "1787606358",
+      "accountKeys": [
+        "GZCnHuFtswvsJftSDmtoHEve8amqNLzAAPvYy8NU3ZNZ",
+        "CMstGXHhXpGifDU7yB27kpaYi6ELs72HYsA8hE5dwKmU",
+        "7KneMUGKGQWkE3s3PVqFkUJ1BcGwtiaSGjMnWNq2XAxd",
+        "4Aqq2AvjTHsW2J3t3i1Pz5LwxWD9n8AhzQ5mP4juHb3T",
+        "26H7uJfss352DnB8uWc1MTgg2Vuk2ZL9oEwV2i7sLTpp",
+        "7AF6WL9wCU17va1t4gmBvgfCcQGcW9z2twkpQDy75aHV",
+        "7nTXU1Ssg4LjpDsmZvhT9eS3RztWNmCCK3LAvzRKDXC2",
+        "SQDS4ep65T869zMMBKyuUq6aD6EgTu8psMjkvj52pCf",
+        "4LvAUyV7R5Dur2JUanZDyRScPNCgvQSguWmZWLRBiBEi",
+        "11111111111111111111111111111111",
+        "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+        "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+      ],
+      "meta": {
+        "err": {
+          "InstructionError": [
+            0,
+            {
+              "Custom": 1
+            }
+          ]
+        },
+        "fee": "10000",
+        "preBalances": [
+          "5471100760",
+          "0",
+          "2081040",
+          "0",
+          "0",
+          "2039280",
+          "2039280",
+          "7001141440",
+          "2039280",
+          "1",
+          "413397035289",
+          "15367267856"
+        ],
+        "postBalances": [
+          "5471090760",
+          "0",
+          "2081040",
+          "0",
+          "0",
+          "2039280",
+          "2039280",
+          "7001141440",
+          "2039280",
+          "1",
+          "413397035289",
+          "15367267856"
+        ],
+        "preTokenBalances": [
+          {
+            "accountIndex": 5,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "4Aqq2AvjTHsW2J3t3i1Pz5LwxWD9n8AhzQ5mP4juHb3T",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "100000",
+              "decimals": 6
+            }
+          },
+          {
+            "accountIndex": 6,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "26H7uJfss352DnB8uWc1MTgg2Vuk2ZL9oEwV2i7sLTpp",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "87390000",
+              "decimals": 6
+            }
+          }
+        ],
+        "postTokenBalances": [
+          {
+            "accountIndex": 5,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "4Aqq2AvjTHsW2J3t3i1Pz5LwxWD9n8AhzQ5mP4juHb3T",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "100000",
+              "decimals": 6
+            }
+          },
+          {
+            "accountIndex": 6,
+            "mint": "4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU",
+            "owner": "26H7uJfss352DnB8uWc1MTgg2Vuk2ZL9oEwV2i7sLTpp",
+            "programId": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+            "uiTokenAmount": {
+              "amount": "87390000",
+              "decimals": 6
+            }
+          }
+        ]
+      }
+    }
+  }
+}

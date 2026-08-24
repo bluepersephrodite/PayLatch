@@ -1,0 +1,17 @@
+{
+  "name": "@paylatch/devnet-proof",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Devnet transaction origination scripts. Isolated from @paylatch/core: this is the only package that handles private keys.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@paylatch/core": "*",
+    "@solana-program/system": "^0.14.0",
+    "@solana-program/token": "^0.16.0",
+    "@solana/kit": "^8.0.0"
+  },
+  "engines": { "node": ">=20.11.0" }
+}
