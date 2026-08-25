@@ -30,5 +30,14 @@
     "tsx": "^4.23.12",
     "typescript": "^5.9.3",
     "vitest": "^4.1.11"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bluepersephrodite/PayLatch.git"
+  },
+  "homepage": "https://github.com/bluepersephrodite/PayLatch#readme",
+  "bugs": {
+    "url": "https://github.com/bluepersephrodite/PayLatch/issues"
+  },
+  "license": "MIT"
 }

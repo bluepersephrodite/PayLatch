@@ -29,6 +29,6 @@ Verifies recipient, exact mint, exact amount, execution result and commitment le
 
 This package never signs a transaction and never handles a private key.
 
-See the [repository README](https://github.com/) for the full design, verification rules, idempotency guarantees and reconciliation behaviour.
+See the [repository README](https://github.com/bluepersephrodite/PayLatch#readme) for the full design, verification rules, idempotency guarantees and reconciliation behaviour.
 
 MIT

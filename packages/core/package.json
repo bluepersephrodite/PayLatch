@@ -16,7 +16,10 @@
       "import": "./dist/store/sqlite.js"
     }
   },
-  "files": ["dist", "README.md"],
+  "files": [
+    "dist",
+    "README.md"
+  ],
   "sideEffects": false,
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
@@ -30,5 +33,24 @@
   "devDependencies": {
     "@types/better-sqlite3": "^7.6.13"
   },
-  "engines": { "node": ">=20.11.0" }
+  "engines": {
+    "node": ">=20.11.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bluepersephrodite/PayLatch.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/bluepersephrodite/PayLatch#readme",
+  "bugs": {
+    "url": "https://github.com/bluepersephrodite/PayLatch/issues"
+  },
+  "keywords": [
+    "solana",
+    "payments",
+    "settlement",
+    "reconciliation",
+    "spl-token",
+    "idempotency"
+  ]
 }
