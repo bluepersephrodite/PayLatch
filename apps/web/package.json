@@ -1,0 +1,17 @@
+{
+  "name": "@paylatch/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Hosted PayLatch verifier: paste a Solana signature, get a settlement verdict.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node ./dist/server.js",
+    "dev": "tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "@paylatch/core": "*"
+  },
+  "engines": { "node": ">=20.11.0" }
+}

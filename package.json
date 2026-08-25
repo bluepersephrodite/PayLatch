@@ -13,7 +13,7 @@
   },
   "scripts": {
     "build": "npm run build -w @paylatch/core && npm run build -w @paylatch/cli",
-    "typecheck": "npm run typecheck -w @paylatch/core && npm run typecheck -w @paylatch/cli && npm run typecheck -w @paylatch/devnet-proof && tsc -p examples/tsconfig.json && tsc -p scripts/tsconfig.json",
+    "typecheck": "npm run typecheck -w @paylatch/core && npm run typecheck -w @paylatch/cli && npm run typecheck -w @paylatch/web && npm run typecheck -w @paylatch/devnet-proof && tsc -p examples/tsconfig.json && tsc -p scripts/tsconfig.json",
     "test": "vitest run --project unit",
     "test:watch": "vitest",
     "test:devnet": "PAYLATCH_DEVNET=1 vitest run --project devnet",
@@ -23,7 +23,8 @@
     "devnet:proof": "tsx apps/devnet-proof/src/main.ts run",
     "capture:fixtures": "tsx scripts/capture-fixtures.ts",
     "verify:all": "npm run typecheck && npm run build && npm run test",
-    "pretest": "npm run build"
+    "pretest": "npm run build",
+    "build:web": "npm run build -w @paylatch/core && node apps/web/build.mjs"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

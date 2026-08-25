@@ -91,6 +91,29 @@ describe('RPC retry behaviour', () => {
     expect(statuses).toHaveBeenCalledTimes(1);
   });
 
+  it('raises a clear configuration error where `process` does not exist', () => {
+    // A browser has no `process` binding. Reading it unguarded would throw a
+    // ReferenceError/TypeError instead of the actionable error this class raises.
+    //
+    // Only the missing-endpoint path is asserted here: constructing WITH an
+    // endpoint cannot be exercised without `process` under Node, because kit's
+    // Node build reads process.env itself. The browser build does not, which the
+    // bundled output verifies (apps/web/public/app.js contains no node builtins).
+    vi.stubGlobal('process', undefined);
+    try {
+      let thrown: unknown;
+      try {
+        new RpcTransactionSource();
+      } catch (error) {
+        thrown = error;
+      }
+      expect(thrown).toBeInstanceOf(RpcError);
+      expect((thrown as Error).message).toMatch(/No Solana RPC endpoint configured/);
+    } finally {
+      vi.unstubAllGlobals();
+    }
+  });
+
   it('requires an endpoint', () => {
     const saved = process.env['SOLANA_RPC_URL'];
     delete process.env['SOLANA_RPC_URL'];

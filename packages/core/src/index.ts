@@ -88,6 +88,8 @@ export {
   UnsupportedOperationError,
 } from './errors.js';
 
+export { MemoryPaymentStore } from './store/memory.js';
+
 export { CHECK_ORDER } from './types.js';
 export type {
   AttemptRecord,

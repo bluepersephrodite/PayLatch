@@ -116,9 +116,11 @@ packages/core          @paylatch/core        the reusable engine; no signing, no
     discovery.ts         addresses to scan when finding a payment
   src/store/
     types.ts             PaymentStore interface; the atomic settle contract
+    memory.ts            in-memory store; no native dependency, runs in a browser
     sqlite.ts            durable SQLite store  (@paylatch/core/sqlite)
 
 apps/cli               @paylatch/cli         developer-facing demo
+apps/web               @paylatch/web         hosted verifier, fully client-side
 apps/devnet-proof      @paylatch/devnet-proof  originates real devnet transactions
 ```
 
@@ -402,6 +404,24 @@ Signatures that landed before the order was created are discarded, as are failed
 V1 is deliberately not an indexing service.
 
 ---
+
+## Hosted verifier
+
+A browser build of the same engine runs at:
+
+**https://bluepersephrodite.github.io/PayLatch/**
+
+Paste a recipient, mint, amount and signature and get the full check matrix back. It ships
+with real devnet transactions preloaded, including one that **failed on chain yet still
+contains a fully formed `spl-token` transfer** — the case that makes instruction parsing
+unsafe.
+
+Verification runs entirely client-side: the browser talks to a public Solana RPC endpoint
+directly, so there is no backend to trust and nothing you type leaves your machine. Its
+"settle twice" button uses `MemoryPaymentStore`, which is exactly-once within the page but
+keeps nothing across a reload; real fulfilment needs `@paylatch/core/sqlite`.
+
+Build it locally with `npm run build:web`, which emits a static bundle to `apps/web/public`.
 
 ## Demo CLI
 

@@ -48,7 +48,7 @@ export class RpcTransactionSource implements TransactionSource {
     if (options.rpc !== undefined) {
       this.#rpc = options.rpc;
     } else {
-      const endpoint = options.endpoint ?? process.env['SOLANA_RPC_URL'];
+      const endpoint = options.endpoint ?? envRpcUrl();
       if (endpoint === undefined || endpoint.trim() === '') {
         throw new RpcError(
           'No Solana RPC endpoint configured. Pass { endpoint } or set SOLANA_RPC_URL.',
@@ -160,6 +160,18 @@ export class RpcTransactionSource implements TransactionSource {
     }
     throw new RpcError(`${operation} failed: ${describe(lastError)}`, { cause: lastError });
   }
+}
+
+/**
+ * Read the default endpoint from the environment, when there is one.
+ *
+ * PayLatch also runs in a browser, where `process` is not defined. Touching it
+ * unguarded would throw a ReferenceError instead of the clear configuration
+ * error this class raises.
+ */
+function envRpcUrl(): string | undefined {
+  if (typeof process === 'undefined') return undefined;
+  return process.env?.['SOLANA_RPC_URL'];
 }
 
 /** Rate limits, gateway errors and network faults are worth another attempt. */

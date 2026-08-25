@@ -37,3 +37,8 @@ id.json
 # scratch
 .scratch/
 coverage/
+
+# local, not part of the published project
+grant-application.md
+grant-submission/
+apps/web/public/
