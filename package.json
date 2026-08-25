@@ -24,7 +24,8 @@
     "capture:fixtures": "tsx scripts/capture-fixtures.ts",
     "verify:all": "npm run typecheck && npm run build && npm run test",
     "pretest": "npm run build",
-    "build:web": "npm run build -w @paylatch/core && node apps/web/build.mjs"
+    "build:web": "npm run build -w @paylatch/core && node apps/web/build.mjs",
+    "pretypecheck": "npm run build -w @paylatch/core"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
