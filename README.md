@@ -563,14 +563,25 @@ Known and deliberate, in rough order of how likely they are to matter.
 
 ## Next milestones
 
-1. **Webhook delivery worker** driven by the existing outbox: at-least-once delivery, exponential backoff, signed payloads, a dead-letter path.
-2. **Postgres store**, implementing `PaymentStore` with `SELECT ... FOR UPDATE` in place of `BEGIN IMMEDIATE`, for multi-host deployments.
-3. **Paginated discovery** with a persisted cursor per recipient, turning reconciliation into a bounded sweep rather than a recent-page scan.
-4. **Reorg awareness**: track payments settled at `confirmed` until they finalize, and emit a compensating event if one is dropped.
-5. **Multi-provider verification**, requiring agreement between two RPC endpoints before settling.
-6. **Token-2022 fee and transfer-hook accounting**, so post-fee received amounts verify correctly.
+Full detail, with implementation notes and definitions of done, is in
+[`docs/ROADMAP.md`](docs/ROADMAP.md). `CLAUDE.md` records the invariants that
+must not break when extending it.
 
----
+The ordering there is deliberate: PayLatch's verification core is correct and
+tested, so the work that matters most is what makes it *usable by someone else*.
+
+1. **Publish `@paylatch/core` to npm.** Until then adoption requires a git clone.
+2. **Webhook delivery worker** on the existing settlement outbox — at-least-once
+   delivery, backoff, signed payloads, dead-letter. This is the gap between
+   "safe to fulfil" and "actually fulfilled" when a process dies mid-fulfilment.
+3. **Postgres store** implementing `PaymentStore` with `SELECT ... FOR UPDATE`,
+   for multi-host deployments.
+4. **Reorg handling below `finalized`**, emitting a compensating event if a
+   transaction settled at `confirmed` is later dropped.
+5. **Multi-provider verification**, requiring agreement between two RPC
+   endpoints before settling.
+6. **Paginated discovery** with a persisted cursor, and Token-2022 transfer-fee
+   accounting.
 
 ## Scope
 
